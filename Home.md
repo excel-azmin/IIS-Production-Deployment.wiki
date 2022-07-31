@@ -1,6 +1,6 @@
-## Configuring a Web Server for Web Deploy Publishing (Web Deploy Handler)
+## Configuring a Web Server for IIS Based Dot NET Production Deployment
 
-This topic describes how to configure an Internet Information Services (IIS) web server to support web publishing and deployment using the IIS Web Deploy Handler. This section will guide you through installing the required products and components on the web server. Before you begin, a good practice is to run Windows Update to ensure that your server is fully up to date.
+This repo we will describes how to configure an Internet Information Services (IIS) web server to support web publishing and deployment using the IIS Web Deploy Handler. This section will guide you through installing the required products and components on the web server. Before you begin, a good practice is to run Windows Update to ensure that your server is fully up to date.
 
 # In this case, you need to follow these things:
 
