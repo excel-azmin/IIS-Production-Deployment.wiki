@@ -57,4 +57,6 @@
 ![image](https://user-images.githubusercontent.com/92359442/182021876-1325dff0-29ba-44eb-88d1-7dd9afaca4b5.png)
 
 
+# Handel Error
 
+If you got any kind of error that related on Deployment you can simply study on [this](https://www.c-sharpcorner.com/article/deploy-asp-net-core-to-iis-by-visual-studio/) article & try to figure it out.
