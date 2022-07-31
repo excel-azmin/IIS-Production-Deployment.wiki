@@ -35,3 +35,6 @@ There are `Six` type of publications available on `Visual Studio`. We will go wi
 
 ![image](https://user-images.githubusercontent.com/92359442/182016997-98e04334-d269-4c32-b307-f5ad12eac987.png)
 
+# Handel Error
+
+If you got any kind of error that related to Application `Publish` you can simply study on [this](https://docs.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-6.0&tabs=visual-studio) article & try to figure it out.
