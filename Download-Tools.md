@@ -16,9 +16,13 @@ To deploy Dot Net Core Application we have to download some tools so that we can
 
 * [Download -> Google Chrome](https://www.google.com/chrome/)
 
+**We need one more important tools To add SSL Certificate in our Applications just following some GUI steps** 
+
+*  [Download -> Certify The Web](https://certifytheweb.com/home/download)
+
 # Installation 
 
-Once you have download all of required Tools then install all of software one by one 
+Once you have download all of required Tools then install all of software one by one. Make sure take patients & follow everything properly.   
 
 
 
