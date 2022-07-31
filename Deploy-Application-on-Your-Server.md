@@ -10,6 +10,30 @@
 
 ![image](https://user-images.githubusercontent.com/92359442/182019579-f0cdfbb8-19f1-42a1-971b-0e831582878f.png)
 
+# Configure Apps Connectivity 
+
+**Configure ADMIN Apps**
+
+* Open your `appsettings.json` file from `Admin` Apps & update database connection with your credential which you have already completed on `Configure Database` this part.
+
+![image](https://user-images.githubusercontent.com/92359442/182021539-5de602a7-d4af-47df-9d96-6f3048389475.png)
+  
+**Configure API Apps**
+
+* Open your `appsettings.json` file from `Api` Apps & update database connection with your credential which you have already completed on `Configure Database` this part.
+
+![image](https://user-images.githubusercontent.com/92359442/182021601-fad6413e-4e4c-49c3-aeb0-da145c736e84.png)
+
+
+**Configure WEB Apps**
+
+* Open your `appsettings.json` file from `Web` Apps & update api connection `Base Url` with your `domain` name which is used for run `API` Applicaiton
+
+![image](https://user-images.githubusercontent.com/92359442/182021728-bc05337a-a981-4db8-af68-1c8264a30270.png)
+
+
+
+
 # Create Site In IIS Manager
 
 * Open your `IIS Manager`  the Expand `Sites`
@@ -25,4 +49,12 @@
 ![image](https://user-images.githubusercontent.com/92359442/182020056-3c128228-dbef-4a44-8448-9b32a60f89ea.png)
 
 * Click OK
+
+
+* **Replicate Same Process for `API` And `Web` Apps** 
+* Now you will get view like this on your `IIS Manager`
+
+![image](https://user-images.githubusercontent.com/92359442/182021876-1325dff0-29ba-44eb-88d1-7dd9afaca4b5.png)
+
+
 
